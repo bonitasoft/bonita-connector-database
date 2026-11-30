@@ -132,7 +132,7 @@
 		<sonar-maven-plugin.version>5.0.0.4389</sonar-maven-plugin.version>
 		<hsqldb.version>2.7.2</hsqldb.version>
 
-		<tomcat-catalina.version>9.0.117</tomcat-catalina.version>
+		<tomcat-catalina.version>9.0.118</tomcat-catalina.version>
 
 		<!-- Maven plugins -->
 		<maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
