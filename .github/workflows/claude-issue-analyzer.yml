@@ -15,7 +15,8 @@ jobs:
     if: >-
       !contains(github.event.issue.labels.*.name, 'beta-feedback') &&
       github.actor != 'github-actions[bot]' &&
-      github.actor != 'dependabot[bot]'
+      github.actor != 'dependabot[bot]' &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
     runs-on: ubuntu-latest
     permissions:
       contents: write
